@@ -1,0 +1,11 @@
+{
+  "outputDirectory": "download-portal",
+  "headers": [
+    {
+      "source": "/downloads/(.*)",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment" }
+      ]
+    }
+  ]
+}

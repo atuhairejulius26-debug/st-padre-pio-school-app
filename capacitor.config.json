@@ -1,0 +1,6 @@
+{
+  "appId": "ug.ac.stpadrepio.sms",
+  "appName": "St Padre Pio Secondary School",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

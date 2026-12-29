@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-electron/
+dist-portable/
+download-portal/downloads/
+*.exe
+*.apk
+*.log
+.DS_Store

@@ -1,0 +1,8 @@
+[build]
+  publish = "download-portal"
+
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    Content-Disposition = "attachment"
+    X-Content-Type-Options = "nosniff"
